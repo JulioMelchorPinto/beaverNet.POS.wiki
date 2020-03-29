@@ -1,0 +1,1 @@
+This is the place for documentation of this sample Point of Sales made by beaverNet [](https://github.com/JulioMelchorPinto/beaverNet.POS/blob/master/beaverNet.POS.WebApp/wwwroot/img/beaverNetLogo39px.png)
